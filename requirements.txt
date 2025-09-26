@@ -1,0 +1,5 @@
+streamlit>=1.36.0
+paho-mqtt>=1.6.1
+streamlit-autorefresh>=1.0.1
+# Proprietary decoder - adjust or install locally
+# ctk_p_3 is assumed to be available in PYTHONPATH
